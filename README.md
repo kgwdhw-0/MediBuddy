@@ -1,0 +1,3 @@
+# Disease-Predicter
+
+MediBuddy
